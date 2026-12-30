@@ -1,0 +1,15 @@
+{
+  "game": "PROJECT NIGHTMARE",
+  "developer": "TITANCORE GAMES",
+  "version": "2.5",
+  "dlcs": [
+    {
+      "id": "ala-selada",
+      "name": "A Ala Selada",
+      "version": "1.0",
+      "content": "dlc/ala-selada/content.json",
+      "embedded": true,
+      "note": "DLC embutida e jogável no index.html; este manifesto é o registro da expansão."
+    }
+  ]
+}

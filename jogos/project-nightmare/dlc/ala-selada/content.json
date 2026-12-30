@@ -1,0 +1,46 @@
+{
+  "id": "ala-selada",
+  "name": "PROJECT NIGHTMARE — DLC: A Ala Selada",
+  "version": "1.0",
+  "gameVersion": "2.5",
+  "description": "Capítulo separado no subsolo do Hospital Santa Noite, em 1974. Você é Lúcia, a enfermeira do turno da noite em que a Ala C foi selada. Morgue, caldeiras, corredor inundado, arquivo/capela e elevador de carga — e a Zeladora, que é cega e caça só pelo som.",
+  "chapter": {
+    "protagonist": "Lúcia Prado, enfermeira",
+    "setting": "Ala C (subsolo do Hospital Santa Noite), 1974",
+    "access": "Menu principal → DLC · A Ala Selada (não exige terminar a campanha; referências leves a ela)",
+    "saveKey": "projectNightmareDLC1",
+    "environments": [
+      "necrotério",
+      "corredor central",
+      "arquivo/capela",
+      "elevador de carga",
+      "sala de caldeiras",
+      "corredor inundado"
+    ],
+    "objectives": [
+      "Achar o fusível da caldeira no necrotério",
+      "Instalar o fusível na caldeira 2",
+      "Drenar o corredor inundado com a roda da válvula",
+      "Pegar a chave do arquivo e abrir o arquivo/capela",
+      "Recuperar o prontuário do Paciente 9",
+      "Religar o elevador de carga e escolher o final"
+    ],
+    "threat": {
+      "name": "A Zeladora",
+      "rule": "Cega: não enxerga e a lanterna não a afasta. Caça pelo som (correr e chapinhar na água atraem de longe; agachar é silencioso) e sente o zumbido da lanterna acesa de perto."
+    },
+    "documents": 4,
+    "endings": [
+      {
+        "id": "dlcEscape",
+        "name": "A Subida",
+        "description": "Fugir pelo elevador com o prontuário, deixando a ala aberta."
+      },
+      {
+        "id": "dlcSeal",
+        "name": "O Selo",
+        "description": "Selar a Ala C por dentro e ficar fazendo a ronda."
+      }
+    ]
+  }
+}
